@@ -1,0 +1,63 @@
+/* Signature identity: oat, cacao, copper and soft sage. */
+:root {
+  --paper:#f8f2e8; --white:#fffaf2; --ink:#30231d; --muted:#5f4439;
+  --line:#dac9b9; --olive:#3f241f; --pink:#793e2f; --gold:#b97458;
+  --sage:#e3e8d9; --sage-ink:#344432; --hero-ink:#3f241f;
+}
+body{background:var(--paper)}
+.wrap{width:min(1160px,calc(100% - 3.5rem))}
+.mast{min-height:87px;border-bottom-color:var(--line)}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font:inherit;line-height:1;text-shadow:none;padding:0;letter-spacing:0;color:var(--ink)}
+.brand-mark{width:clamp(35px,4.2vw,51px);height:auto;flex:none}
+.brand .wordmark{display:grid;justify-items:start;min-width:0;color:var(--ink)}
+.brand .wordmark-kicker{display:block;font:750 .64rem/1.1 system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#634235}
+.brand .wordmark-name{display:block;font:400 clamp(2.15rem,4.6vw,3.45rem)/.87 var(--script);letter-spacing:0;color:var(--ink);padding:.07em .11em .04em .02em}
+.mast nav a{color:var(--ink);min-height:44px;display:inline-flex;align-items:center}
+.mast .nav-book{border-color:#af8875;padding:.42rem 1rem;color:#542c24;background:#fff7ec}
+.mast .nav-book:hover{background:#f1dbcf}
+.hero{gap:clamp(1.5rem,5vw,5.7rem);min-height:0;padding-block:clamp(2.25rem,5vw,4.85rem)}
+.intro .eyebrow{color:#664336}
+.hero h1,.section-head h2{color:var(--ink)}
+.hero h1 .signature,.signature{color:#773e31}
+.intro-copy{margin:1.05rem 0 1.35rem}
+.button.solid{background:#633526;color:#fff9ef;box-shadow:0 3px 7px #3f241f1c}
+.button.solid:hover{background:#4a271e}
+.text-link{text-decoration-color:#a16c53}
+.identity-card{min-width:0;position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;min-height:clamp(330px,36vw,476px);border-radius:47% 47% 1.25rem 1.25rem / 31% 31% 1.25rem 1.25rem;margin:0;background:radial-gradient(ellipse at 36% 2%,#754335 0,transparent 62%),var(--hero-ink);box-shadow:0 16px 34px #3f241f2c;border:1px solid #7f4b37}
+.identity-card:before{content:"";position:absolute;z-index:-1;inset:12px;border:1px solid #d6997480;border-radius:inherit;pointer-events:none}
+.identity-lines{position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.47;background:repeating-radial-gradient(ellipse at 109% 120%,transparent 0 10%,#d5a78a45 10.2%,transparent 10.7% 12%);mask-image:linear-gradient(150deg,transparent 8%,transparent 44%,black 85%)}
+.identity-lockup{text-align:center;padding:2rem 1rem;color:#fff1dc;position:relative}
+.identity-lockup img{display:block;margin:0 auto .6rem;width:clamp(60px,8vw,92px);height:auto}
+.identity-lockup .identity-kicker,.identity-lockup .identity-caption{font-size:.78rem;font-weight:680;text-transform:uppercase;letter-spacing:.32em;color:#f2c8ac}
+.identity-kicker{margin:0}
+.identity-lockup .identity-script{font:400 clamp(4.1rem,8vw,7.15rem)/.91 var(--script);margin:.2rem 0 .4rem;padding:.08em .2em .05em .09em}
+.identity-caption{margin:.3rem 0 0}
+.instagram{background:var(--sage);border-color:#cbd3bf}
+.ig-heading header p:not(.eyebrow),.ig-note{color:var(--sage-ink)}
+.ig-profile,.ig-cards article{background:#fefbf3;border-color:#b7c1aa}
+#ig-frame iframe{border-color:#c6cdbd}
+.visit .questions details{border-bottom-color:var(--line)}
+.book{background:linear-gradient(133deg,#3f241f,#573024);color:var(--white)}
+.book .signature{color:#f1bd9e}
+.booking-panel{border-color:#b88771;background:#fff2dc0e}
+.cream{background:#f5d0b2;color:#3f241f}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#7b4734}
+.book a:focus-visible{outline-color:#f7d9ba}
+@media(max-width:700px){
+  .wrap{width:calc(100% - 2rem)}
+  .mast{min-height:69px;gap:.45rem}
+  .mast nav{gap:.5rem}
+  .mast .nav-book{padding:.4rem .67rem;font-size:.9rem}
+  .brand-mark{width:36px}
+  .hero{padding-block:1.9rem 2.65rem;gap:1.45rem}
+  .hero h1{font-size:clamp(2.8rem,11.4vw,4.25rem)}
+  .hero h1 .signature{font-size:1.13em}
+  .intro-copy{font-size:1rem;max-width:34ch;margin:.85rem 0 1.1rem}
+  .identity-card{min-height:clamp(237px,63vw,336px)}
+  .identity-lockup{padding:1.25rem 1rem}
+  .identity-lockup .identity-script{font-size:clamp(3.8rem,13.4vw,5.7rem)}
+}
+@media(max-width:410px){
+  .mast nav a:not(.nav-book){display:none}
+  .hero .actions{column-gap:.85rem}
+}
